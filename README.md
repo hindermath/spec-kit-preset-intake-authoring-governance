@@ -1,6 +1,6 @@
 # Intake Authoring Governance
 
-<!-- current-package: 0.3.16 -->
+<!-- current-package: 0.3.17 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,17 @@ Erstelle aus einer Quelle einen klaren Arbeitsauftrag mit prüfbarem Ziel.
 
 ## Einstieg / Getting started
 
-**v0.3.16** · Spec Kit `>=0.8.3` · Priorität / Priority **64**
+**v0.3.17** · Spec Kit `>=0.8.3` · Priorität / Priority **64**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info intake-authoring-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-authoring-governance/releases/tag/v0.3.16) · [Versionshinweise v0.3.16](docs/release-0.3.16-validation.md) · [Früherer Nachweis v0.3.9](docs/release-0.3.9-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-authoring-governance/releases) · [Versionshinweise v0.3.17](docs/release-0.3.17-validation.md) · [Früherer Nachweis v0.3.9](docs/release-0.3.9-validation.md)
+
+Installiere v0.3.17 erst, wenn die Version und ihr geprüftes Archiv auf der Release-Seite verfügbar sind.
+
+Install v0.3.17 only once the release page lists this version and its verified archive.
 
 **English**
 
@@ -34,16 +38,16 @@ Beschreibe je Bedienweg die nötige Laufzeit, Eingaben, Grenzen, beobachtbare Er
 
 <span lang="en">For each interface specify runtime, inputs, boundaries, observable outcomes, errors and recovery steps. Name deliverables and testable acceptance criteria with examples. Ask about units, precision and rounding only when relevant. Clarify missing criteria before approval. Preparing multiple intakes does not authorize implementation.</span>
 
-Paketversion / Package version: **0.3.16**. Der Installationsbefehl steht
+Paketversion / Package version: **0.3.17**. Der Installationsbefehl steht
 auf einer Zeile und bindet das genaue Release-ZIP, damit die automatische
 Community-Prüfung ihn direkt auswerten kann. Die Generatorvorlage bindet
-0.3.16; bekannte Schema-2-Receipts einschließlich 0.3.6, 0.3.7, 0.3.8, 0.3.9, 0.3.10, 0.3.11 bis 0.3.15 bleiben
+0.3.17; bekannte Schema-2-Receipts einschließlich 0.3.6, 0.3.7, 0.3.8, 0.3.9, 0.3.10, 0.3.11 bis 0.3.16 bleiben
 gültig und unverändert. Dieser Patch gleicht die DE-/EN-Anleitung aneinander an.
 Keine neue Command-, Schema-, Prioritäts- oder Ausführungsberechtigung.
 
 The installation command is a single line bound to the exact release ZIP for
-automatic community validation. The generator template binds 0.3.16 and keeps
-known schema-2 receipts, including 0.3.6 through 0.3.15, valid without rewriting
+automatic community validation. The generator template binds 0.3.17 and keeps
+known schema-2 receipts, including 0.3.6 through 0.3.16, valid without rewriting
 them. This patch aligns the German/English instructions. No new command,
 schema, priority or execution authority is introduced.
 See [patch preparation and documentation](docs/release-0.3.9-validation.md).
@@ -58,9 +62,9 @@ Running Active series with an Active member may have no additional Eligible
 candidate. The candidate remains N/A; this grants no execution authority.
 Ready still requires exactly one candidate, and all integrity checks remain.
 
-Beispiel für das Zusammenspiel von Authoring 0.3.16, Review 0.2.11 und Sequencing 0.4.0. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
+Beispiel für das Zusammenspiel von Authoring 0.3.17, Review 0.2.12 und Sequencing 0.4.1. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
 
-Example with Authoring 0.3.16, Review 0.2.11 and Sequencing 0.4.0. The earlier example with 0.3.10, 0.2.7 and 0.2.11 is historical. A version list provides no field test evidence.
+Example with Authoring 0.3.17, Review 0.2.12 and Sequencing 0.4.1. The earlier example with 0.3.10, 0.2.7 and 0.2.11 is historical. A version list provides no field test evidence.
 
 Fuer die Python-basierten Pruefungen eine gepflegte Python-Version verwenden.
 macOS-System-Python 3.9 kann gueltige UTC-Zeitstempel mit sieben Nachkommastellen
@@ -195,7 +199,7 @@ and freshness without writing.*
 ## Installation / Install
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-intake-authoring-governance/archive/refs/tags/v0.3.16.zip --priority 64
+specify preset add --from https://github.com/hindermath/spec-kit-preset-intake-authoring-governance/archive/refs/tags/v0.3.17.zip --priority 64
 specify preset list
 specify preset info intake-authoring-governance
 specify preset resolve intake-authoring-policy-template
