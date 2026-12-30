@@ -1,10 +1,10 @@
 # Intake Authoring Governance – Anleitung
 
-<!-- current-package: 0.3.16 -->
+<!-- current-package: 0.3.17 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.3.16** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-authoring-governance/releases/tag/v0.3.16) · [Versionshinweise v0.3.16](release-0.3.16-validation.md) · [Früherer Nachweis v0.3.9](release-0.3.9-validation.md)
+**v0.3.17** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-authoring-governance/releases) · [Versionshinweise v0.3.17](release-0.3.17-validation.md) · [Früherer Nachweis v0.3.9](release-0.3.9-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info intake-authoring-governance
 specify preset resolve intake-governance-config-template
 ~~~
 
-`info` soll `intake-authoring-governance` in Version v0.3.16 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `intake-authoring-governance` in Version v0.3.17 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 
@@ -75,7 +75,7 @@ Die Rolle beschreibt die Art der Aufgabe. Die Tabelle zeigt die Zuordnung in [mo
 
 Die Installation wechselt kein Modell. Treffen mehrere Vorgaben zusammen, beachtet der autonome Ablauf die stärkste erforderliche Rolle. Die Priorität regelt die Reihenfolge der Vorlagen. Auch ein reiner Zugriffstest kann Kontingent verbrauchen und braucht eine eigene Freigabe.
 
-Beispiel für das Zusammenspiel von Authoring 0.3.16, Review 0.2.11 und Sequencing 0.4.0. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
+Beispiel für das Zusammenspiel von Authoring 0.3.17, Review 0.2.12 und Sequencing 0.4.1. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
 
 <a id="help"></a>
 
